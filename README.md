@@ -225,7 +225,7 @@ Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de 
 
 ## 👥 Auteurs
 
-- Développeur initial - [Votre nom](https://github.com/tematrius)
+- Développeur initial - [Tematrius](https://github.com/tematrius)
 
 ## 🙏 Remerciements
 

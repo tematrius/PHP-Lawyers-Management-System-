@@ -1,11 +1,24 @@
 <?php
-	session_start();
-	if($_SESSION['login']==TRUE AND $_SESSION['status']=='Active'){
-		
-		//session_start();
-		include("db_con/dbCon.php");
-		
-	?>
+/**
+ * Redirection: findlawyer2.php → user_find.php
+ * 
+ * Cette page a été consolidée. Toutes les recherches d'avocats
+ * pour utilisateurs connectés sont maintenant dans user_find.php
+ * 
+ * Conservée pour la rétrocompatibilité avec les liens existants.
+ */
+
+session_start();
+if(isset($_SESSION['login']) && $_SESSION['login'] == TRUE && $_SESSION['status'] == 'Active'){
+	header("Location: user_find.php");
+} else {
+	header("Location: login.php");
+}
+exit();
+?>
+
+<!-- ANCIENNE VERSION SAUVEGARDÉE DANS backup_old_pages/findlawyer2.php -->
+<?php /*
 	<!doctype html>
 	<html lang="en">
 		<head>

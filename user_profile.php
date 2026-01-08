@@ -55,7 +55,7 @@
 						<div class="sidebar-heading">Mon Profile</div>
 						<div class="list-group list-group-flush">
 							<a href="user_dashboard.php" class="list-group-item list-group-item-action bg-light">Dashboard</a><!--this page-->
-							<a href="lawyerfind.php" class="list-group-item list-group-item-action bg-light">Avocats</a><!--this page-->
+							<a href="user_find.php" class="list-group-item list-group-item-action bg-light">Avocats</a><!--this page-->
 							<a href="user_profile.php" class="list-group-item list-group-item-action bg-light">Editer Profile</a><!--user_profile page-->
 							<a href="user_booking.php" class="list-group-item list-group-item-action bg-light">Reservations</a><!--booking page-->
 							<a href="update_password.php" class="list-group-item list-group-item-action bg-light">Modifier mot de passe</a>
