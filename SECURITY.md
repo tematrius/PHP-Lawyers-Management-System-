@@ -96,7 +96,7 @@ Les vulnérabilités corrigées seront listées ici avec leurs CVE si applicable
 
 ## Contact de sécurité
 
-- Email: security@votre-email.com
+- Email: nolymashika21@gmail.com
 - PGP Key: [Si applicable]
 
 ---

@@ -225,7 +225,7 @@ Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de 
 
 ## 👥 Auteurs
 
-- Développeur initial - [Votre nom](https://github.com/votre-username)
+- Développeur initial - [Votre nom](https://github.com/tematrius)
 
 ## 🙏 Remerciements
 
@@ -237,8 +237,8 @@ Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de 
 ## 📞 Contact
 
 Pour toute question ou suggestion:
-- 📧 Email: votre.email@example.com
-- 🐛 Issues: [GitHub Issues](https://github.com/votre-username/PHP-Lawyers-Management-System/issues)
+- 📧 Email: nolymashika21@gmail.com
+- 🐛 Issues: [GitHub Issues](https://github.com/tematrius/PHP-Lawyers-Management-System-/issues)
 
 ---
 
