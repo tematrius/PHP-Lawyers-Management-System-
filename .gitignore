@@ -1,0 +1,110 @@
+# PHP Lawyers Management System - .gitignore
+
+# Configuration files with sensitive data
+db_con/dbCon.php
+db_con/db_login.php
+
+# Uploaded files and images
+images/upload/*
+!images/upload/.gitkeep
+Admin/img/upload/*
+!Admin/img/upload/.gitkeep
+
+# PHP
+*.log
+*.tmp
+*.cache
+error_log
+php_errors.log
+
+# Session files
+sessions/
+tmp/
+temp/
+
+# Composer
+/vendor/
+composer.lock
+composer.phar
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Backup files
+*.bak
+*.backup
+*.sql.gz
+*.sql.zip
+*.old
+*~
+
+# Node modules (if using any frontend build tools)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Build and cache directories
+/build/
+/dist/
+/.cache/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# PHPUnit
+/phpunit.xml
+.phpunit.result.cache
+
+# Testing
+tests/_output/*
+tests/_support/_generated
+
+# Documentation builds
+/docs/_build/
+
+# Sensitive information
+config/production.php
+secrets.php
+credentials.json
+
+# Temporary PHP files
+*.php~
+*.phps
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
+# Logs
+logs/
+*.log
+
+# Database dumps (keep templates in SQL DATABASE/)
+*.sql
+!SQL\ DATABASE/*.sql
+db_backup/
+backups/
